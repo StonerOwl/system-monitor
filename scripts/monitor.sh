@@ -73,4 +73,5 @@ if [ "$http_status" = "200" ]; then
 else
     echo "Web service: Check failed"
 fi
+echo "Kernel Version: $(uname -r)"
 } > reports/health.txt
