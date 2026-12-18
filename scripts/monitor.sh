@@ -1,4 +1,7 @@
+
+
  #!/bin/bash
+# Automated System Monitoring and Log Analyzer
 cd "$(dirname "$0")/.." || exit 1
 mkdir -p logs reports || exit 1
 http_status=$(curl -s -o /dev/null -w "%{http_code}" --max-time 5 https://example.com)
