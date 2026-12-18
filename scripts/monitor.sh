@@ -1,4 +1,4 @@
-
+# Version 1
 
  #!/bin/bash
 # Automated System Monitoring and Log Analyzer
