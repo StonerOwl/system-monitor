@@ -17,7 +17,7 @@ echo "$timestamp" >> logs/cpu.log
 echo "RAM Usage: $ram%" >> logs/memory.log
 echo "disc usage: $disc%" >>logs/disk.log
 echo "cpu: $cpu%" >> logs/cpu.log
-
+echo "Faulty feature"
 if [ "$ram" -ge 80 ]; then 
 echo "warning"
 else
@@ -74,3 +74,4 @@ else
     echo "Web service: Check failed"
 fi
 } > reports/health.txt
+echo "Testing Git staging"
